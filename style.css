@@ -1,3 +1,4 @@
+@import url("https://beyond-smp.com/network-theme.css");
 @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap');
 :root{--bg:#080d14;--panel:#101923;--text:#f5f2df;--muted:#9da8b3;--line:#2a3745;--gold:#f4c51b;--gold2:#ffdf55}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 82% 8%,rgba(244,197,27,.12),transparent 30rem),radial-gradient(circle at 10% 40%,rgba(20,70,120,.2),transparent 32rem),var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;line-height:1.5}a{color:inherit;text-decoration:none}
